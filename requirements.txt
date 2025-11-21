@@ -2,3 +2,5 @@ fastapi==0.109.0
 uvicorn[standard]==0.27.0
 pydantic==2.6.4
 python-multipart==0.0.6
+email-validator
+smtplib  # (optional, already included in Python stdlib so you may skip)

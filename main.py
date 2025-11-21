@@ -41,7 +41,7 @@ SMTP_SERVER = os.getenv("SMTP_SERVER", "smtp.gmail.com")
 SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
 SMTP_EMAIL = os.getenv("SMTP_EMAIL")
 SMTP_PASSWORD = os.getenv("SMTP_PASSWORD")
-API_SECRET_KEY = os.getenv("API_SECRET_KEY", "your-secret-key-change-this")
+API_SECRET_KEY = os.getenv("API_SECRET_KEY", "a91ef84b3689b37873ad6fbba5a31cd975d6e8212a853ea4da659f50a8a12c08")
 
 # Validate configuration
 if not all([SMTP_EMAIL, SMTP_PASSWORD]):
